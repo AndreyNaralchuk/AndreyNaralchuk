@@ -128,12 +128,13 @@ is secure, and what is good enough to put in front of real users.
 
 | Project | What it does | Built with | Link |
 |---|---|---|---|
+| AND5_Toolbar_Runner | Windows system tray toolbar. A menu item runs a script or program as administrator. | C17, Win32 API, XmlLite, CMake, PowerShell | https://github.com/AndreyNaralchuk/AND5_Toolbar_Runner |
+| AND5_Context_Menu | Windows Explorer context menu manager. | C17, Win32 API, XmlLite, Task Scheduler API, CMake, PowerShell | https://github.com/AndreyNaralchuk/AND5_Context_Menu |
 | WoodFur | Landing page for a solid-wood furniture brand, with an order/contact form | HTML/CSS/JS + Google Apps Script | https://woodfurnitur.netlify.app |
 | Building Tracker with GoogleMAP| Interactive map app: draw a zone, see under-construction real-estate objects nearby — developer, address, progress %, completion date, update history | Vite, vanilla JS, Leaflet (draw + marker clustering) | https://and5-construction-tracker.netlify.app/ |
 | Sport2Sales | Lead-capture landing page for athlete/sports sales, form submits straight to Google Sheets | HTML/JS + Google Apps Script | https://athletessales.netlify.app/ |
 | AI Sales Chatbot | AI chat assistant for the WoodFur store — answers furniture questions, recommends products with prices, keeps context across the conversation | vibecoding, AI stack | <a href="assets/ChatBot_Screen.png"><img src="assets/ChatBot_Screen.png" width="120" alt="AI Chatbot screenshot"></a> |
-| AND5_Toolbar_Runner | Windows system tray toolbar. The tray icon opens a menu built from one XML file. A menu item runs a script or program as administrator. | C17, Win32 API, XmlLite, CMake, PowerShell | https://github.com/AndreyNaralchuk/AND5_Toolbar_Runner |
-| AND5_Context_Menu | Windows Explorer context menu manager. One XML file describes the menu. The program writes it into the registry (no admin rights needed) and runs the script as the user or as administrator, with or without the UAC prompt. | C17, Win32 API, XmlLite, Task Scheduler API, CMake, PowerShell | https://github.com/AndreyNaralchuk/AND5_Context_Menu |
+
 
 _Live link for the AI Sales Chatbot to be added._
 
