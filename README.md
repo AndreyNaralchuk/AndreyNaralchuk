@@ -107,13 +107,13 @@ is secure, and what is good enough to put in front of real users.
 ![DevOps](https://img.shields.io/badge/DevOps-0A66C2?style=flat-square&logo=azuredevops&logoColor=white)
 ![CI/CD](https://img.shields.io/badge/CI%2FCD-0A66C2?style=flat-square&logo=githubactions&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
+ 
 **Databases**
 
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=databricks&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
-**Tools and platforms**
+**Tools and platforms**  
 
 ![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-333333?style=flat-square&logo=linux&logoColor=white)
@@ -159,3 +159,4 @@ _Live link for the AI Sales Chatbot to be added._
 
 <sub>This README is a draft, stored separately in `markdown/` for review. It
 is not the published GitHub profile README yet.</sub>
+
