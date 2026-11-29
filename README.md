@@ -2,8 +2,6 @@
   <img src="assets/banner.png" alt="Andrey Naralchuk — AI Vibecoding" width="100%">
 </p>
 
-<h1 align="center">Andrey Naralchuk</h1>
-
 <p align="center">
   <b>AI Vibecoding — from websites and landing pages to full CRM systems</b>
 </p>
