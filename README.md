@@ -24,7 +24,9 @@ Need a website, a landing page, a CRM or an low level internal tool? Send me a s
 description of what the product must do and for whom. You get a first working
 draft in 1–2 days.
 
-**Contact:** [naralchuk@andrey.fi](mailto:naralchuk@andrey.fi) · [andrey.fi](https://andrey.fi)
+**Contact:**
+[![E-mail](https://img.shields.io/badge/E--mail-naralchuk%40andrey.fi-0A66C2?style=flat-square&logo=gmail&logoColor=white)](mailto:naralchuk@andrey.fi)
+[![Website](https://img.shields.io/badge/Website-andrey.fi-0A66C2?style=flat-square&logo=googlechrome&logoColor=white)](https://andrey.fi)
 
 ---
 
