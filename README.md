@@ -170,9 +170,9 @@ is secure, and what is good enough to put in front of real users.
 
 | Project | What it does | Built with | Link |
 |---|---|---|---|
-| AND5_sudoku | Sudoku solver with a 9 x 9 grid and a menu: type digits or open a text file, press F5 to see the solution. Solver ported from a 2019 console version. | C17, Win32 API, GDI, CMake, PowerShell | https://github.com/AndreyNaralchuk/AND5_sudoku |
 | AND5_Toolbar_Runner | System tray toolbar. A menu item runs a script or program as administrator. | C17, Win32 API, XmlLite, CMake, PowerShell | https://github.com/AndreyNaralchuk/AND5_Toolbar_Runner |
 | AND5_Context_Menu | Windows Explorer context menu manager. | C17, Win32 API, XmlLite, Task Scheduler API, CMake, PowerShell | https://github.com/AndreyNaralchuk/AND5_Context_Menu |
+| AND5_sudoku | Sudoku solver with a 9 x 9 grid and a menu: type digits or open a text file, press F5 to see the solution. Solver ported from a 2019 console version. | C17, Win32 API, GDI, CMake, PowerShell | https://github.com/AndreyNaralchuk/AND5_sudoku |
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=AndreyNaralchuk&show_icons=true&hide_border=true" alt="GitHub stats" height="150">
