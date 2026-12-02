@@ -14,7 +14,7 @@
 </p>
 
 ---
-
+ 
 ## About
 
 I build real, working software by talking to AI as a part of typing by
@@ -128,6 +128,7 @@ is secure, and what is good enough to put in front of real users.
 |---|---|---|---|
 | AND5_Toolbar_Runner | Windows system tray toolbar. A menu item runs a script or program as administrator. | C17, Win32 API, XmlLite, CMake, PowerShell | https://github.com/AndreyNaralchuk/AND5_Toolbar_Runner |
 | AND5_Context_Menu | Windows Explorer context menu manager. | C17, Win32 API, XmlLite, Task Scheduler API, CMake, PowerShell | https://github.com/AndreyNaralchuk/AND5_Context_Menu |
+| AND5_sudoku | Windows sudoku solver. 9 x 9 grid with a menu: type digits or open a text file, press F5 to see the solution. Solver ported from a 2019 console version. | C17, Win32 API, GDI, CMake, PowerShell | https://github.com/AndreyNaralchuk/AND5_sudoku |
 | WoodFur | Landing page for a solid-wood furniture brand, with an order/contact form | HTML/CSS/JS + Google Apps Script | https://woodfurnitur.netlify.app |
 | Building Tracker with GoogleMAP| Interactive map app: draw a zone, see under-construction real-estate objects nearby — developer, address, progress %, completion date, update history | Vite, vanilla JS, Leaflet (draw + marker clustering) | https://and5-construction-tracker.netlify.app/ |
 | Sport2Sales | Lead-capture landing page for athlete/sports sales, form submits straight to Google Sheets | HTML/JS + Google Apps Script | https://athletessales.netlify.app/ |
