@@ -24,7 +24,7 @@ Need a website, a landing page, a CRM or an low level internal tool? Send me a s
 description of what the product must do and for whom. You get a first working
 draft in 1–2 days.
 
-**Contact:** [e-mail](mailto:naralchukg@andrey.fi) · [andrey.fi](https://andrey.fi)
+**Contact:** [e-mail](mailto:naralchuk@andrey.fi) · [andrey.fi](https://andrey.fi)
 
 ---
 
