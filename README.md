@@ -74,6 +74,10 @@ I build real, working software manually or with a help of AI. Architecture of so
 ### Windows desktop tools
 - Small native Windows programs in C17 and the Win32 API: tray tools, shell
   extensions, utilities. One exe, no installer, no runtime.
+
+### Developer tools
+- Command line tools for documentation and build pipelines, for example a
+  draw.io to SVG converter in Python with no extra packages.
   
 ### MVPs & prototypes
 - Turn an idea into a clickable, working prototype in days.
@@ -183,6 +187,12 @@ is secure, and what is good enough to put in front of real users.
 | Toolbar Runner | System tray toolbar. A menu item runs a script or program as administrator. | ![C17](https://img.shields.io/badge/C17-A8B9CC?style=flat-square&logo=c&logoColor=white) ![Win32 API](https://img.shields.io/badge/Win32%20API-0078D6?style=flat-square&logo=windows&logoColor=white) ![XmlLite](https://img.shields.io/badge/XmlLite-555555?style=flat-square) ![CMake](https://img.shields.io/badge/CMake-008FBA?style=flat-square&logo=cmake&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white) | https://github.com/AndreyNaralchuk/AND5_Toolbar_Runner |
 | Context Menu | Windows Explorer context menu manager. | ![C17](https://img.shields.io/badge/C17-A8B9CC?style=flat-square&logo=c&logoColor=white) ![Win32 API](https://img.shields.io/badge/Win32%20API-0078D6?style=flat-square&logo=windows&logoColor=white) ![XmlLite](https://img.shields.io/badge/XmlLite-555555?style=flat-square) ![Task Scheduler API](https://img.shields.io/badge/Task%20Scheduler%20API-0078D6?style=flat-square&logo=windows&logoColor=white) ![CMake](https://img.shields.io/badge/CMake-008FBA?style=flat-square&logo=cmake&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white) | https://github.com/AndreyNaralchuk/AND5_Context_Menu |
 | Sudoku | Sudoku solver with a 9 x 9 grid and a menu. Solver ported from a 2019 console version. | ![C17](https://img.shields.io/badge/C17-A8B9CC?style=flat-square&logo=c&logoColor=white) ![Win32 API](https://img.shields.io/badge/Win32%20API-0078D6?style=flat-square&logo=windows&logoColor=white) ![GDI](https://img.shields.io/badge/GDI-0078D6?style=flat-square&logo=windows&logoColor=white) ![CMake](https://img.shields.io/badge/CMake-008FBA?style=flat-square&logo=cmake&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white) | https://github.com/AndreyNaralchuk/AND5_sudoku |
+
+### Developer tools (Python)
+
+| Project | What it does | Built with | Link |
+|---|---|---|---|
+| DRAWIO to SVG Converter | Command line converter from draw.io diagrams (plain or compressed) to `.drawio.svg`: one SVG picture that GitHub, Azure DevOps and Markdown preview show, with the editable draw.io model inside. Converts files and folder trees, embeds images, checks the result. No draw.io, no network, standard library only. | ![Python](https://img.shields.io/badge/Python%203.8%2B-3776AB?style=flat-square&logo=python&logoColor=white) ![draw.io](https://img.shields.io/badge/draw.io-F08705?style=flat-square&logo=diagramsdotnet&logoColor=white) ![SVG](https://img.shields.io/badge/SVG-FFB13B?style=flat-square&logo=svg&logoColor=black) ![XML](https://img.shields.io/badge/XML-555555?style=flat-square) ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white) | https://github.com/AndreyNaralchuk/AND5_DRAWIO_to_SVG_Converter |
 
 ---
 
