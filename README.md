@@ -20,7 +20,7 @@
 
 ## Open to projects
 
-Need a website, a landing page, a CRM or an low level internal tool? Send me a short
+Need a website, a landing page, a CRM or a low-level internal tool? Send me a short
 description of what the product must do and for whom. You get a first working
 draft in 1–2 days.
 
@@ -32,7 +32,7 @@ draft in 1–2 days.
 
 ## About
 
-I build real, working software manually or with a help of AI. Architecture of software is the core part for me. AI generates routine that is how project is ready for testing fastly. Working software in days, not months.
+I build real, working software manually or with a help of AI. Architecture of software is the core part for me. AI generates the routine code, so a project is ready for testing fast. Working software in days, not months.
 
 - **Now:** building websites, landing pages, and CRM systems for small and
   medium businesses, end to end, manually or with AI-assisted development. Also native
@@ -77,8 +77,11 @@ I build real, working software manually or with a help of AI. Architecture of so
 
 ### Developer tools
 - Command line tools for documentation and build pipelines, for example a
-  draw.io to SVG converter in Python with no extra packages.
-  
+  draw.io to SVG converter in Python with no extra packages, or a Markdown to
+  HTML converter in TypeScript.
+- Frameworks and libraries: a framework for static sites with articles,
+  PHP libraries for AI agents and PowerPoint files.
+
 ### MVPs & prototypes
 - Turn an idea into a clickable, working prototype in days.
 - Validate the idea with real users before investing in a full build.
@@ -108,6 +111,7 @@ is secure, and what is good enough to put in front of real users.
 ![Claude Code](https://img.shields.io/badge/Claude%20Code-agent-D97757?style=flat-square)
 ![Vibecoding](https://img.shields.io/badge/Method-Vibecoding-6C3EE0?style=flat-square)
 ![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering-6C3EE0?style=flat-square)
+![Claude API](https://img.shields.io/badge/Claude%20API-D97757?style=flat-square&logo=anthropic&logoColor=white)
 
 **Languages**
 
@@ -116,10 +120,15 @@ is secure, and what is good enough to put in front of real users.
 ![C](https://img.shields.io/badge/C-expert-A8B9CC?style=flat-square&logo=c&logoColor=white&labelColor=283593)
 ![C++](https://img.shields.io/badge/C++-expert-00599C?style=flat-square&logo=cplusplus&logoColor=white&labelColor=283593)
 ![Java](https://img.shields.io/badge/Java-expert-007396?style=flat-square&logo=openjdk&logoColor=white&labelColor=283593)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
 **Frontend & product**
 
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
+![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
@@ -151,6 +160,8 @@ is secure, and what is good enough to put in front of real users.
 
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=sqlite&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-07405E?style=flat-square&logo=sqlite&logoColor=white)
 
 **Tools and platforms**  
 
@@ -179,6 +190,20 @@ is secure, and what is good enough to put in front of real users.
 | [Building Tracker with Google Map](https://and5-construction-tracker.netlify.app/) | Interactive map app: draw a zone, see under-construction real-estate objects nearby — developer, address, progress %, completion date, update history | ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![Vanilla JS](https://img.shields.io/badge/Vanilla%20JS-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Leaflet (draw + marker clustering)](https://img.shields.io/badge/Leaflet-draw%20%2B%20marker%20clustering-199900?style=flat-square&logo=leaflet&logoColor=white) ![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white) |
 | [Sport2Sales](https://athletessales.netlify.app/) | Lead-capture landing page for athlete/sports sales, the form submits straight to Google Sheets | ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Google Apps Script](https://img.shields.io/badge/Google%20Apps%20Script-4285F4?style=flat-square&logo=google&logoColor=white) ![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white) |
 | [AI Sales Chatbot](assets/ChatBot_Screen.png) | AI chat assistant for the WoodFur store — answers furniture questions, recommends products with prices, keeps context across the conversation | ![Vibecoding](https://img.shields.io/badge/Method-Vibecoding-6C3EE0?style=flat-square) ![AI stack](https://img.shields.io/badge/AI%20stack-6C3EE0?style=flat-square) |
+
+### Web frameworks (TypeScript, Angular, Astro)
+
+| Project | What it does | Built with |
+|---|---|---|
+| [Angular Web Kit](https://github.com/AndreyNaralchuk/AND5_Angular_Web_Kit) | Framework for static sites with articles: design tokens with a light and dark theme, Angular components, Astro layouts with SEO, tags and RSS. Includes the command line tool `and5-md`, which converts Markdown to HTML, removes dangerous HTML and reports broken links. Version 0.1.0. | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white) ![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white) ![Markdown](https://img.shields.io/badge/Markdown-000000?style=flat-square&logo=markdown&logoColor=white) ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white) |
+
+### AI tools and PHP libraries
+
+The repositories of these projects are private.
+
+| Project | What it does | Built with |
+|---|---|---|
+| PPTX SDK | PHP library that creates PowerPoint files: slides, pictures, text animation by letter or by word. No Office needed. Version 1.0.0. | ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white) ![PowerPoint](https://img.shields.io/badge/PowerPoint-B7472A?style=flat-square&logo=microsoftpowerpoint&logoColor=white) |
 
 ### Windows desktop tools (C17, Win32 API)
 
