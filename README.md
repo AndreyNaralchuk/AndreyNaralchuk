@@ -79,8 +79,7 @@ I build real, working software manually or with a help of AI. Architecture of so
 - Command line tools for documentation and build pipelines, for example a
   draw.io to SVG converter in Python with no extra packages, or a Markdown to
   HTML converter in TypeScript.
-- Frameworks and libraries: a framework for static sites with articles,
-  PHP libraries for AI agents and PowerPoint files.
+- Frameworks: a framework for static sites with articles.
 
 ### MVPs & prototypes
 - Turn an idea into a clickable, working prototype in days.
@@ -196,14 +195,6 @@ is secure, and what is good enough to put in front of real users.
 | Project | What it does | Built with |
 |---|---|---|
 | [Angular Web Kit](https://github.com/AndreyNaralchuk/AND5_Angular_Web_Kit) | Framework for static sites with articles: design tokens with a light and dark theme, Angular components, Astro layouts with SEO, tags and RSS. Includes the command line tool `and5-md`, which converts Markdown to HTML, removes dangerous HTML and reports broken links. Version 0.1.0. | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white) ![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white) ![Markdown](https://img.shields.io/badge/Markdown-000000?style=flat-square&logo=markdown&logoColor=white) ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white) |
-
-### AI tools and PHP libraries
-
-The repositories of these projects are private.
-
-| Project | What it does | Built with |
-|---|---|---|
-| PPTX SDK | PHP library that creates PowerPoint files: slides, pictures, text animation by letter or by word. No Office needed. Version 1.0.0. | ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white) ![PowerPoint](https://img.shields.io/badge/PowerPoint-B7472A?style=flat-square&logo=microsoftpowerpoint&logoColor=white) |
 
 ### Windows desktop tools (C17, Win32 API)
 
